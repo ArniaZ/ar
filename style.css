@@ -1,0 +1,304 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Times New Roman", Times, serif;
+}
+
+body{
+    background-color: #f5fffd;
+    color: #333;
+    background-image: url("background.JPG");
+}
+
+/* ================= HEADER ================= */
+
+header{
+    background-color: #20B2AA;
+    padding: 20px 0;
+}
+
+.navbar{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    color: white;
+    font-size: 28px;
+}
+
+.navbar ul{
+    list-style: none;
+    display: flex;
+}
+
+.navbar ul li{
+    margin-left: 25px;
+}
+
+.navbar ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover{
+    color: #dffcf8;
+}
+
+/* ================= HOME ================= */
+
+.hero{
+    width: 90%;
+    margin: auto;
+    min-height: 85vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-text{
+    width: 50%;
+}
+
+.hero-text h3{
+    color: #20B2AA;
+    font-size: 28px;   
+}
+
+.hero-text h1{
+    font-size: 55px;
+    margin: 15px 0;
+}
+
+.hero-text p{
+    font-size: 18px;
+    line-height: 30px;
+    margin-bottom: 30px;
+}
+
+.btn{
+    display: inline-block;
+    background-color: #20B2AA;
+    color: white;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+}
+
+.btn:hover{
+    background-color: #178d87;
+}
+
+.hero-image{
+    width: 40%;
+    text-align: center;
+}
+
+.hero-image img{
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #20B2AA;
+}
+
+.hero-image img:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+/* ================= HALAMAN ================= */
+
+.container{
+    width: 90%;
+    margin: auto;
+    padding: 60px 0;
+}
+
+.title{
+    text-align: center;
+    color: #20B2AA;
+    margin-bottom: 40px;
+}
+
+/* ================= ABOUT ================= */
+
+.about{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.about img{
+    width: 280px;
+    border-radius: 10px;
+}
+
+.about-text{
+    flex: 1;
+    line-height: 30px;
+
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    border-left: 8px solid #20B2AA;
+}
+
+/* ================= PORTFOLIO ================= */
+
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.card{
+    width: 31%;
+    background: white;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+.card h3{
+    padding: 15px;
+}
+
+.card p{
+    padding: 0 15px 20px;
+}
+
+.card{
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* ================= GALLERY ================= */
+
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+}
+
+.gallery img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.gallery img:hover{
+    transform: scale(1.03);
+}
+
+/* ================= CONTACT ================= */
+
+.contact{
+    text-align: center;
+}
+
+.contact a{
+    display: block;
+    width: 300px;
+    margin: 20px auto;
+    padding: 15px;
+    background: #20B2AA;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.contact a:hover{
+    background: #178d87;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background: #20B2AA;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* ================= NEXT BUTTON ================= */
+
+.next-button{
+    width:100%;
+    display:flex;
+    justify-content:flex-end;
+    margin-top:70px;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+    position:relative;
+}
+
+.title::after{
+    content:"";
+    width:80px;
+    height:4px;
+    background:#20B2AA;
+    display:block;
+    margin:10px auto;
+    border-radius:5px;
+}
+
+.bubble{
+    background: rgba(255,255,255,0.95);
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    border-left: 8px solid #20B2AA;
+}
+.bubble{
+    transition: 0.3s;
+}
+
+.bubble:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.bubble-name{
+    display:inline-block;
+    position:relative;
+    margin-top:20px;
+    padding:12px 25px;
+    background:white;
+    color:#20B2AA;
+    border-radius:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    font-weight:bold;
+}
+
+.bubble-name::after{
+    content:"";
+    position:absolute;
+    top:-8px;
+    left:35px;
+    border-width:0 8px 10px 8px;
+    border-style:solid;
+    border-color:transparent transparent white transparent;
+}
